@@ -1,0 +1,255 @@
+.wishlist {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.wishlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.wishlist-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.wishlist-count {
+  background: #667eea;
+  color: white;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.empty-wishlist {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.3;
+}
+
+.empty-wishlist h3 {
+  margin: 0 0 0.5rem 0;
+  color: #666;
+}
+
+.empty-wishlist p {
+  color: #999;
+  margin-bottom: 2rem;
+}
+
+.browse-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.browse-btn:hover {
+  background: #5a6fd8;
+}
+
+.wishlist-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.share-wishlist, .clear-wishlist {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #667eea;
+  background: white;
+  color: #667eea;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s;
+}
+
+.share-wishlist:hover {
+  background: #667eea;
+  color: white;
+}
+
+.clear-wishlist {
+  border-color: #ff4757;
+  color: #ff4757;
+}
+
+.clear-wishlist:hover {
+  background: #ff4757;
+  color: white;
+}
+
+.wishlist-items {
+  margin-bottom: 2rem;
+}
+
+.wishlist-item {
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  align-items: center;
+  transition: box-shadow 0.3s;
+}
+
+.wishlist-item:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.item-image {
+  position: relative;
+}
+
+.item-image img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.out-of-stock {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff4757;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.item-details h4 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.item-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 0.5rem;
+}
+
+.item-added {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.in-stock {
+  color: #4CAF50;
+  font-weight: 600;
+}
+
+.notify-btn {
+  color: #ff9800;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.item-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.move-to-cart, .remove-item {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.3s;
+}
+
+.move-to-cart {
+  background: #667eea;
+  color: white;
+}
+
+.move-to-cart:hover:not(:disabled) {
+  background: #5a6fd8;
+}
+
+.move-to-cart:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.remove-item {
+  background: #f8f9fa;
+  color: #666;
+  border: 1px solid #ddd;
+}
+
+.remove-item:hover {
+  background: #ff4757;
+  color: white;
+  border-color: #ff4757;
+}
+
+.wishlist-summary {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  border-top: 2px solid #667eea;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.summary-item:last-child {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.add-all-to-cart {
+  width: 100%;
+  padding: 1rem;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-all-to-cart:hover {
+  background: #45a049;
+}

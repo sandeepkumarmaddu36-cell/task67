@@ -1,0 +1,219 @@
+.invoice {
+  background: white;
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+@media print {
+  .invoice {
+    box-shadow: none;
+    margin: 0;
+    padding: 1rem;
+  }
+  
+  .invoice-actions {
+    display: none;
+  }
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #667eea;
+}
+
+.invoice-title h2 {
+  margin: 0 0 0.5rem 0;
+  color: #667eea;
+  font-size: 2rem;
+}
+
+.invoice-no {
+  color: #666;
+  font-weight: 500;
+}
+
+.company-info h1 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.company-info p {
+  margin: 0.2rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.invoice-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.invoice-detail h4 {
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+.invoice-detail p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+.status-paid {
+  color: #4CAF50;
+  font-weight: bold;
+  background: #e8f5e9;
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+}
+
+.invoice-table {
+  margin-bottom: 2rem;
+  overflow-x: auto;
+}
+
+.invoice-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.invoice-table th {
+  background: #667eea;
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.invoice-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  color: #555;
+}
+
+.invoice-table tr:hover {
+  background: #f8f9fa;
+}
+
+.invoice-totals {
+  margin-left: auto;
+  max-width: 300px;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.totals-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  color: #555;
+}
+
+.totals-row.grand-total {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 2px solid #ddd;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.delivery-info {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #e8f5e9;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+}
+
+.delivery-info h4 {
+  margin: 0 0 1rem 0;
+  color: #2e7d32;
+}
+
+.delivery-info p {
+  margin: 0.3rem 0;
+  color: #555;
+}
+
+.invoice-footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.thank-you {
+  font-size: 1.2rem;
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-note {
+  color: #666;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.invoice-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.print-btn, .download-btn, .home-btn {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.print-btn {
+  background: #2196F3;
+  color: white;
+}
+
+.print-btn:hover {
+  background: #1976D2;
+}
+
+.download-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.download-btn:hover {
+  background: #45a049;
+}
+
+.home-btn {
+  background: #667eea;
+  color: white;
+}
+
+.home-btn:hover {
+  background: #5a6fd8;
+}
+

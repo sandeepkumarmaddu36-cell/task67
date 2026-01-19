@@ -1,0 +1,179 @@
+.qr-code-payment {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.payment-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.payment-header h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.payment-amount {
+  font-size: 1.2rem;
+  color: #667eea;
+}
+
+.qr-container {
+  margin-bottom: 2rem;
+}
+
+.qr-code-display {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.qr-simulation {
+  width: 250px;
+  height: 250px;
+  border: 3px solid;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+.qr-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.qr-cell {
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.qr-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.method-logo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.payment-details {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.upi-details {
+  margin-bottom: 1.5rem;
+}
+
+.upi-details h4 {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.upi-id-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.upi-id {
+  flex: 1;
+  font-family: monospace;
+  font-size: 1.1rem;
+  color: #333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.copy-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.copy-btn:hover {
+  background: #5a6fd8;
+}
+
+.payment-steps h4 {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.payment-steps ol {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #666;
+}
+
+.payment-steps li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.payment-confirm-btn {
+  width: 100%;
+  padding: 1rem;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.payment-confirm-btn:hover {
+  background: #45a049;
+}
+
+.payment-success {
+  text-align: center;
+  padding: 2rem;
+  background: #e8f5e9;
+  border-radius: 10px;
+  border: 2px solid #4CAF50;
+}
+
+.success-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.payment-success p {
+  font-size: 1.2rem;
+  color: #2e7d32;
+  margin: 0;
+}
